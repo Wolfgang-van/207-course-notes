@@ -1,29 +1,47 @@
+/**
+ * Represents a rectangle with a width and height.
+ */
 public class Rectangle {
     private double width;
     private double height;
 
-    public Rectangle(double w,double h){
-        this.width=w;
-        this.height=h;
-    }
-
-    public double area(){
-        return width*height;
+    /**
+     * Creates a rectangle with the specified dimensions.
+     *
+     * @param width the width of the rectangle
+     * @param height the height of the rectangle
+     */
+    public Rectangle(double width, double height) {
+        this.width = width;
+        this.height = height;
     }
 
     /**
-     * scales the rectangle
-     * @param factor
+     * Calculates the area of the rectangle.
+     *
+     * @return the area of the rectangle
      */
-    public void scale(double factor) {
-      width = width * factor;
-      height = height * factor;
+    public double area() {
+        return width * height;
     }
 
-    public boolean isLargerThan(Rectangle other){
-        if(area() > other.area())
-            return true;
-        else
-            return false;
+    /**
+     * Scales both dimensions of the rectangle.
+     *
+     * @param factor the factor by which to scale the dimensions
+     */
+    public void scale(double factor) {
+        width *= factor;
+        height *= factor;
+    }
+
+    /**
+     * Determines whether this rectangle has a larger area.
+     *
+     * @param other the rectangle to compare with
+     * @return true if this rectangle has a larger area
+     */
+    public boolean isLargerThan(Rectangle other) {
+        return area() > other.area();
     }
 }
