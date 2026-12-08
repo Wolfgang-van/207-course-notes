@@ -18,8 +18,8 @@ public class MyHashing {
   public static final int MODULO = 42;
 
   /** Creates a MyHashing whose seed starts at 0. */
-  public MyHashing(int seed) {
-    this.seed = seed;
+  public MyHashing() {
+    this.seed = 0;
   }
 
   /**
